@@ -142,6 +142,13 @@ img {
     display: inline-block;
 }
 
+.intro-icon {
+    width: 80px;
+    height: auto;
+    margin: 0 auto 1.5rem auto;
+    display: block;
+}
+
 .intro-section h2::after {
     content: '';
     display: block;
@@ -166,7 +173,7 @@ img {
     background-image: url('images/visual-strip-bg.jpg');
     background-size: cover;
     background-position: center 30%;
-    background-attachment: scroll;
+    background-attachment: fixed;
 }
 
 /* Community Support Section */
@@ -425,6 +432,12 @@ footer {
     margin-top: 1.5rem;
     opacity: 0.8;
     font-size: 0.8rem;
+}
+
+.credit {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
 }
 
 .credit a {
